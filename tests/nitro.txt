@@ -1,0 +1,10 @@
+
+ RUN  v5.1.2 apps/mobile-nitro
+
+
+ Test Files  1 passed (1)
+      Tests  14 passed (14)
+   Start at  15:58:49
+   Duration  909ms (tests 64%, import 21%, transform 7%, setup 7%, worker 1%)
+
+exit 0

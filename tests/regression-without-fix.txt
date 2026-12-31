@@ -1,0 +1,31 @@
+
+ RUN  v5.1.2 packages/client-runtime
+
+ ❯ src/work-log/presentation.test.ts (54 tests | 1 failed) 29ms
+   ❯ summarizeToolGroup follow-on clauses (2)
+     × lowercases a Turkish İ without leaving a combining dot 2ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/work-log/presentation.test.ts > summarizeToolGroup follow-on clauses > lowercases a Turkish İ without leaving a combining dot
+AssertionError: expected 'Ran 1 command and i̇çerik 1 kez arandı' to be 'Ran 1 command and içerik 1 kez arandı' // Object.is equality
+
+Expected: "Ran 1 command and içerik 1 kez arandı"
+Received: "Ran 1 command and i̇çerik 1 kez arandı"
+
+ ❯ src/work-log/presentation.test.ts:435:64
+    433|       ) as typeof english;
+    434|     };
+    435|     expect(summarizeToolGroup(entries, turkish, "tr").summary).toBe(
+       |                                                                ^
+    436|       "Ran 1 command and içerik 1 kez arandı",
+    437|     );
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 53 passed (54)
+   Start at  15:59:16
+   Duration  491ms (import 49%, transform 29%, setup 13%, tests 8%)
+

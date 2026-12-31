@@ -1,0 +1,7 @@
+15:59:20 [types] Generated 31ms
+15:59:20 [check] Getting diagnostics for Astro files in apps/marketing...
+Result (63 files): 
+- 0 errors
+- 0 warnings
+- 0 hints
+

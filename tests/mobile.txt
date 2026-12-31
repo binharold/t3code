@@ -1,0 +1,10 @@
+
+ RUN  v5.1.2 apps/mobile
+
+
+ Test Files  1 passed (1)
+      Tests  3 passed (3)
+   Start at  15:58:48
+   Duration  454ms (tests 46%, setup 36%, transform 13%, import 3%, worker 1%)
+
+exit 0

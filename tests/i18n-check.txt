@@ -1,0 +1,2 @@
+i18n catalogs match the source in apps/web, apps/mobile, apps/desktop.
+exit 0

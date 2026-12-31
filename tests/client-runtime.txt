@@ -1,0 +1,46 @@
+
+ RUN  v5.1.2 packages/client-runtime
+
+### Client multi-route failover, anti-flapping & connection hygiene
+
+| Metric | Observed | Ceiling | Headroom | Status |
+| --- | ---: | ---: | ---: | --- |
+| LAN -> Tailnet failover time on blackhole + network-changed | 3,400 ms | 4,000 ms | +600 ms | PASS |
+| Tailnet -> Relay failover time on blackhole + network-changed | 15,200 ms | 16,000 ms | +800 ms | PASS |
+| Max open sockets after 3-tier failover | 1 | 1 | +0 | PASS |
+| Flapping LAN connect/drop cycles over 10m (with healthy Relay) | 2 | 2 | +0 | PASS |
+| HTTP requests sent to 401-refused LAN over 30m Relay session | 12 | 15 | +3 | PASS |
+| HTTP probes sent to silent LAN + Tailnet over 30m Relay session | 8 | 10 | +2 | PASS |
+| Outage attempt duration (silent LAN+Tailnet, Relay refused) | 5,500 ms | 6,000 ms | +500 ms | PASS |
+| Direct HTTP probes per attempt (silent LAN+Tailnet, Relay refused) | 4 | 4 | +0 | PASS |
+| Mobile long-resume recovery time against silently dead socket | 350 ms | 1,500 ms | +1,150 ms | PASS |
+| Open sockets remaining after mobile long-resume replacement | 1 | 1 | +0 | PASS |
+| Cold-start connect latency at home with remembered Relay (dead work LAN) | 100 ms | 150 ms | +50 ms | PASS |
+| First cold-start connect latency with [silent work LAN, fast home LAN] | 125 ms | 150 ms | +25 ms | PASS |
+| Reconnect latency with [silent LAN, tailnet answering in 100 ms] | 440 ms | 500 ms | +60 ms | PASS |
+| Open sockets remaining after 3x toggle + disable | 0 | 0 | +0 | PASS |
+| HTTP/WS/Relay requests sent over 5m while disabled | 0 | 0 | +0 | PASS |
+
+### Client reactivity & cache-write efficiency
+
+| Metric | Observed | Ceiling | Headroom | Status |
+| --- | ---: | ---: | ---: | --- |
+| Quiet thread notifications across 50 streamed text deltas | 0 | 0 | +0 | PASS |
+| Timeline item-list notifications across 50 streamed text deltas | 0 | 0 | +0 | PASS |
+| Thread disk cache saves during 60s streaming turn | 0 | 0 | +0 | PASS |
+| Quiet shell/workspace/nav notifications across 20 streaming ticks | 0 | 0 | +0 | PASS |
+| Shell state emissions across 50 live thread.updated deltas | 4 | 4 | +0 | PASS |
+| Shell disk cache saves on 20 cursor-only & enrichment updates | 0 | 0 | +0 | PASS |
+| Config disk cache saves across 20 provider checkStamps over 4m | 0 | 0 | +0 | PASS |
+
+
+ Test Files  266 passed (266)
+      Tests  2356 passed (2356)
+   Start at  15:58:26
+   Duration  35.33s (import 56%, tests 20%, transform 13%, setup 10%, worker 1%)
+
+     Import  1028 modules were evaluated 27825 times · 145.41s total, 56% of tracked time
+             ~13.26s faster with isolate: false — shared modules are evaluated once per worker instead of once per file
+             learn more: https://vitest.dev/guide/improving-performance#test-isolation
+
+exit 0

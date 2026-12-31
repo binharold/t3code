@@ -1,0 +1,16 @@
+15:59:16 [types] Generated 27ms
+15:59:16 [check] Getting diagnostics for Astro files in apps/marketing...
+src/i18n/tr.ts:82:5 - error ts(2322): Type 'string' is not assignable to type 'readonly string[]'.
+
+82     ctaTitle: "Ajanlarınız bir terminalden daha iyisini hak ediyor.",
+       ~~~~~~~~
+src/i18n/tr.ts:42:5 - error ts(2322): Type 'string' is not assignable to type 'readonly string[]'.
+
+42     harnessTitle: "Kendi aboneliğinizi getirin",
+       ~~~~~~~~~~~~
+
+Result (63 files): 
+- 2 errors
+- 0 warnings
+- 0 hints
+

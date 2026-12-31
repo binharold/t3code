@@ -1,0 +1,13 @@
+The `css.devSourcemap` option is deprecated. Please use `dev.sourcemap.css` instead.
+The `css.devSourcemap` option is deprecated. Please use `dev.sourcemap.css` instead.
+The `css.devSourcemap` option is deprecated. Please use `dev.sourcemap.css` instead.
+
+ RUN  v5.1.2 apps/web
+
+
+ Test Files  1 passed (1)
+      Tests  5 passed (5)
+   Start at  15:58:30
+   Duration  15.60s (transform 71%, setup 26%, import 2%)
+
+exit 0
