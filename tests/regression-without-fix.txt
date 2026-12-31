@@ -1,31 +1,65 @@
 
  RUN  v5.1.2 packages/client-runtime
 
- ❯ src/work-log/presentation.test.ts (54 tests | 1 failed) 29ms
-   ❯ summarizeToolGroup follow-on clauses (2)
-     × lowercases a Turkish İ without leaving a combining dot 2ms
+ ❯ src/work-log/presentation.test.ts (56 tests | 3 failed) 30ms
+   ❯ summarizeToolGroup follow-on clauses (4)
+     × joins the Turkish clause İçerik 1 kez arandı 3ms
+     × joins the Turkish clause T3 araçları 1 kez arandı 1ms
+     × joins the Turkish clause MCP sunucuları 1 kez kontrol edildi 0ms
 
-⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 3 ⎯⎯⎯⎯⎯⎯⎯
 
- FAIL  src/work-log/presentation.test.ts > summarizeToolGroup follow-on clauses > lowercases a Turkish İ without leaving a combining dot
+ FAIL  src/work-log/presentation.test.ts > summarizeToolGroup follow-on clauses > joins the Turkish clause İçerik 1 kez arandı
 AssertionError: expected 'Ran 1 command and i̇çerik 1 kez arandı' to be 'Ran 1 command and içerik 1 kez arandı' // Object.is equality
 
 Expected: "Ran 1 command and içerik 1 kez arandı"
 Received: "Ran 1 command and i̇çerik 1 kez arandı"
 
- ❯ src/work-log/presentation.test.ts:435:64
-    433|       ) as typeof english;
-    434|     };
-    435|     expect(summarizeToolGroup(entries, turkish, "tr").summary).toBe(
+ ❯ src/work-log/presentation.test.ts:437:64
+    435|       return (String(english) === "Searched code 1 time" ? label : eng…
+    436|     };
+    437|     expect(summarizeToolGroup(entries, turkish, "tr").summary).toBe(`R…
        |                                                                ^
-    436|       "Ran 1 command and içerik 1 kez arandı",
-    437|     );
+    438|   });
+    439| });
 
-⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/3]⎯
+
+ FAIL  src/work-log/presentation.test.ts > summarizeToolGroup follow-on clauses > joins the Turkish clause T3 araçları 1 kez arandı
+AssertionError: expected 'Ran 1 command and t3 araçları 1 kez a…' to be 'Ran 1 command and T3 araçları 1 kez a…' // Object.is equality
+
+Expected: "Ran 1 command and T3 araçları 1 kez arandı"
+Received: "Ran 1 command and t3 araçları 1 kez arandı"
+
+ ❯ src/work-log/presentation.test.ts:437:64
+    435|       return (String(english) === "Searched code 1 time" ? label : eng…
+    436|     };
+    437|     expect(summarizeToolGroup(entries, turkish, "tr").summary).toBe(`R…
+       |                                                                ^
+    438|   });
+    439| });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/3]⎯
+
+ FAIL  src/work-log/presentation.test.ts > summarizeToolGroup follow-on clauses > joins the Turkish clause MCP sunucuları 1 kez kontrol edildi
+AssertionError: expected 'Ran 1 command and mCP sunucuları 1 ke…' to be 'Ran 1 command and MCP sunucuları 1 ke…' // Object.is equality
+
+Expected: "Ran 1 command and MCP sunucuları 1 kez kontrol edildi"
+Received: "Ran 1 command and mCP sunucuları 1 kez kontrol edildi"
+
+ ❯ src/work-log/presentation.test.ts:437:64
+    435|       return (String(english) === "Searched code 1 time" ? label : eng…
+    436|     };
+    437|     expect(summarizeToolGroup(entries, turkish, "tr").summary).toBe(`R…
+       |                                                                ^
+    438|   });
+    439| });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/3]⎯
 
 
  Test Files  1 failed (1)
-      Tests  1 failed | 53 passed (54)
-   Start at  15:59:16
-   Duration  491ms (import 49%, transform 29%, setup 13%, tests 8%)
+      Tests  3 failed | 53 passed (56)
+   Start at  16:24:24
+   Duration  475ms (import 56%, transform 22%, setup 13%, tests 8%, worker 1%)
 
