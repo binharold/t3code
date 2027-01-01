@@ -4,7 +4,7 @@
 
  Test Files  2 passed (2)
       Tests  17 passed (17)
-   Start at  16:45:06
-   Duration  24.83s (transform 87%, setup 10%, import 3%)
+   Start at  11:50:52
+   Duration  5.26s (transform 83%, setup 11%, import 6%)
 
 exit 0

@@ -1,5 +1,6 @@
-16:45:26 [types] Generated 65ms
-16:45:26 [check] Getting diagnostics for Astro files in apps/marketing...
+11:51:08 [vite] Re-optimizing dependencies because lockfile has changed
+11:51:08 [types] Generated 103ms
+11:51:08 [check] Getting diagnostics for Astro files in apps/marketing...
 Result (63 files): 
 - 0 errors
 - 0 warnings

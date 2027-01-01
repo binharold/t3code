@@ -4,7 +4,7 @@
 
  Test Files  1 passed (1)
       Tests  3 passed (3)
-   Start at  16:45:32
-   Duration  710ms (tests 63%, setup 27%, transform 6%, import 4%, worker 1%)
+   Start at  11:50:25
+   Duration  673ms (tests 71%, setup 14%, transform 11%, import 3%, worker 1%)
 
 exit 0
