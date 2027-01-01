@@ -1,4 +1,4 @@
-main d1446b4dc1: 19695 strings (web 12052, mobile 7465, desktop 178)
+main cfc350d0f8: 19695 strings (web 12052, mobile 7465, desktop 178)
 33350        2026-11-11 missing 12042/7465/178 = 19685         covered 0.1%     stale 62
 38681        2026-11-23 missing 10865/7269/178 = 18312         covered 7.0%     stale 13656
 39688        2026-11-20 missing 10899/7283/178 = 18360         covered 6.8%     stale 13239
@@ -8,4 +8,4 @@ main d1446b4dc1: 19695 strings (web 12052, mobile 7465, desktop 178)
 53760        2026-12-11 missing 1243/1661/23 = 2927            covered 85.1%    stale 634
 56031        2026-12-27 missing 579/544/4 = 1127               covered 94.3%    stale 480
 talaslabs-1  2026-12-23 missing 767/982/4 = 1753               covered 91.1%    stale 566
-this-pr      2027-01-01 missing 1/0/0 = 1                      covered 100.0%   stale 1
+this-pr      2027-01-01 missing 0/0/0 = 0                      covered 100.0%   stale 0

@@ -1,18 +1,6 @@
 
  RUN  v5.1.2 packages/client-runtime
 
-### Client reactivity & cache-write efficiency
-
-| Metric | Observed | Ceiling | Headroom | Status |
-| --- | ---: | ---: | ---: | --- |
-| Quiet thread notifications across 50 streamed text deltas | 0 | 0 | +0 | PASS |
-| Timeline item-list notifications across 50 streamed text deltas | 0 | 0 | +0 | PASS |
-| Thread disk cache saves during 60s streaming turn | 0 | 0 | +0 | PASS |
-| Quiet shell/workspace/nav notifications across 20 streaming ticks | 0 | 0 | +0 | PASS |
-| Shell state emissions across 50 live thread.updated deltas | 4 | 4 | +0 | PASS |
-| Shell disk cache saves on 20 cursor-only & enrichment updates | 0 | 0 | +0 | PASS |
-| Config disk cache saves across 20 provider checkStamps over 4m | 0 | 0 | +0 | PASS |
-
 ### Client multi-route failover, anti-flapping & connection hygiene
 
 | Metric | Observed | Ceiling | Headroom | Status |
@@ -33,14 +21,26 @@
 | Open sockets remaining after 3x toggle + disable | 0 | 0 | +0 | PASS |
 | HTTP/WS/Relay requests sent over 5m while disabled | 0 | 0 | +0 | PASS |
 
+### Client reactivity & cache-write efficiency
+
+| Metric | Observed | Ceiling | Headroom | Status |
+| --- | ---: | ---: | ---: | --- |
+| Quiet thread notifications across 50 streamed text deltas | 0 | 0 | +0 | PASS |
+| Timeline item-list notifications across 50 streamed text deltas | 0 | 0 | +0 | PASS |
+| Thread disk cache saves during 60s streaming turn | 0 | 0 | +0 | PASS |
+| Quiet shell/workspace/nav notifications across 20 streaming ticks | 0 | 0 | +0 | PASS |
+| Shell state emissions across 50 live thread.updated deltas | 4 | 4 | +0 | PASS |
+| Shell disk cache saves on 20 cursor-only & enrichment updates | 0 | 0 | +0 | PASS |
+| Config disk cache saves across 20 provider checkStamps over 4m | 0 | 0 | +0 | PASS |
+
 
  Test Files  270 passed (270)
       Tests  2471 passed (2471)
-   Start at  11:50:25
-   Duration  25.12s (import 55%, transform 19%, tests 15%, setup 11%, worker 1%)
+   Start at  11:52:58
+   Duration  38.59s (import 57%, tests 20%, setup 12%, transform 10%)
 
-     Import  1041 modules were evaluated 28795 times · 97.20s total, 55% of tracked time
-             ~8.90s faster with isolate: false — shared modules are evaluated once per worker instead of once per file
+     Import  1041 modules were evaluated 28788 times · 162.08s total, 57% of tracked time
+             ~14.85s faster with isolate: false — shared modules are evaluated once per worker instead of once per file
              learn more: https://vitest.dev/guide/improving-performance#test-isolation
 
 exit 0
